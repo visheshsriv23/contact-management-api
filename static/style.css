@@ -1,0 +1,23 @@
+body { 
+    font-family: -apple-system, sans-serif; 
+    text-align: center; 
+    padding: 50px; 
+    background-color: #f9f9f9; 
+}
+.card { 
+    max-width: 500px; 
+    margin: 0 auto; 
+    background: white; 
+    padding: 30px; 
+    border-radius: 12px; 
+}
+h1 { 
+    color: #2b6cb0;
+ }
+.status {
+     display: inline-block; 
+     padding: 6px 12px; 
+     background: #48bb78; 
+     color: white; 
+     border-radius: 20px; 
+    }
