@@ -1,2 +1,7 @@
 flask
 gunicorn
+Flask-SQLAlchemy
+PyJWT
+PyMySQL
+python-dotenv
+werkzeug
